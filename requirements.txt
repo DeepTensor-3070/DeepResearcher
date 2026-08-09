@@ -1,0 +1,25 @@
+# Core LangChain
+langchain
+langchain-core
+
+# Agent orchestration + ReAct agent
+langgraph
+
+# Groq LLM integration
+langchain-groq
+
+# Tavily web search tool
+langchain-tavily
+tavily-python
+
+# Web scraping / BeautifulSoup tool
+beautifulsoup4
+requests
+lxml
+
+# Environment variables / configuration
+python-dotenv
+
+# Data validation and schemas
+pydantic
+typing-extensions
