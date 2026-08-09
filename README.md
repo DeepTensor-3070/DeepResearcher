@@ -1,4 +1,4 @@
-# DeepResearcher
+# ResearchForge
 
 A 4-agent research pipeline that searches the web, scrapes the most relevant source, writes a structured report, and critiques its own output — with a Streamlit UI on top.
 
